@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LivrExpress Dakar | Livraison Rapide & Express en 45 Min à Dakar</title>
+  <meta name="description" content="LivrExpress est le service de livraison rapide n°1 à Dakar. Colis, repas, e-commerce et plis urgents livrés en moins de 45 minutes partout à Dakar et en banlieue.">
+  <meta name="keywords" content="livraison dakar, coursier dakar, livraison express senegal, livraison colis dakar, livraison almadies plateau yoff, livrexpress">
+  
+  <!-- Open Graph / Meta Réseaux Sociaux -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LivrExpress Dakar - Livraison Express en 45 Min">
+  <meta property="og:description" content="Faites livrer vos colis, plis et commandes e-commerce à Dakar en toute sécurité 7j/7.">
+  <meta property="og:locale" content="fr_FR">
+  
+  <!-- Google Fonts : Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230066FF'><path d='M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1.1-2.2l-3.4-2.6A2 2 0 0 0 16.3 8H14V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v11c0 .6.4 1 1 1h2m0 0a3 3 0 1 0 6 0m-6 0a3 3 0 1 1 6 0m6 0a3 3 0 1 0 6 0m-6 0a3 3 0 1 1 6 0'/></svg>">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. En-tête & Navigation
+       ========================================================================== -->
+  <header class="header" id="mainHeader">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="#hero" class="logo" aria-label="LivrExpress Accueil">
+        <div class="logo-icon">
+          <!-- Icône Scooter / Express SVG -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1.1-2.2l-3.4-2.6A2 2 0 0 0 16.3 8H14V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v11c0 .6.4 1 1 1h2"></path>
+            <circle cx="7" cy="17" r="3"></circle>
+            <circle cx="17" cy="17" r="3"></circle>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <div class="logo-brand">Livr<span class="accent">Express</span></div>
+          <span class="logo-tagline">Dakar &bull; 7j/7</span>
+        </div>
+      </a>
+
+      <!-- Menu Navigation Desktop -->
+      <nav class="nav-menu" aria-label="Navigation principale">
+        <a href="#hero" class="nav-link active">Accueil</a>
+        <a href="#comment-ca-marche" class="nav-link">Comment ça marche</a>
+        <a href="#tarifs" class="nav-link">Tarifs</a>
+        <a href="#simulateur" class="nav-link">Simulateur</a>
+        <a href="#temoignages" class="nav-link">Témoignages</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Actions Rapides & WhatsApp -->
+      <div class="nav-actions">
+        <a href="#" class="btn btn-whatsapp btn-nav-whatsapp" onclick="openWhatsApp('Bonjour LivrExpress ! Je souhaite réserver un coursier à Dakar.'); return false;">
+          <!-- Icône WhatsApp SVG -->
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+        <button class="btn btn-primary" data-open-modal="true" data-plan="express">
+          Commander
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Ouvrir le menu">
+          <!-- Icône Menu Hamburger SVG -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Déroulant Mobile -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#hero" class="nav-link">Accueil</a>
+      <a href="#comment-ca-marche" class="nav-link">Comment ça marche</a>
+      <a href="#tarifs" class="nav-link">Tarifs & Offres</a>
+      <a href="#simulateur" class="nav-link">Simulateur de prix</a>
+      <a href="#temoignages" class="nav-link">Témoignages clients</a>
+      <a href="#contact" class="nav-link">Contact & Agence</a>
+      <button class="btn btn-primary btn-block" data-open-modal="true" data-plan="express" style="margin-top: 1rem;">
+        Commander un coursier maintenant
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         2. Section Hero (Accroche principale)
+         ========================================================================== -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Colonne Texte & CTA -->
+          <div class="hero-content reveal">
+            <div class="hero-pill">
+              <span class="status-indicator">
+                <span class="badge badge-pulse"></span>
+                Disponibilité en direct :
+              </span>
+              <span>24 coursiers actifs à Dakar</span>
+            </div>
+
+            <h1 class="hero-title">
+              Vos livraisons à Dakar en moins de <span class="gradient-text">45 minutes</span> chrono !
+            </h1>
+
+            <p class="hero-description">
+              Colis urgents, plis confidentiels, commandes e-commerce ou repas : nos livreurs certifiés à moto sillonnent tout Dakar et sa banlieue 7j/7 en toute sécurité.
+            </p>
+
+            <div class="hero-actions">
+              <button class="btn btn-primary" data-open-modal="true" data-plan="express">
+                <span>Commander un coursier</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+              
+              <a href="#simulateur" class="btn btn-secondary">
+                <span>Calculer mon tarif</span>
+              </a>
+            </div>
+
+            <!-- Preuve sociale & Avis -->
+            <div class="hero-trust">
+              <div class="trust-avatars">
+                <div class="avatar">AD</div>
+                <div class="avatar">MN</div>
+                <div class="avatar">CF</div>
+                <div class="avatar avatar-count">+5k</div>
+              </div>
+              <div class="trust-info">
+                <div class="trust-stars">
+                  <!-- 5 Etoiles SVG -->
+                  <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+                <div class="trust-text">
+                  <strong>4.9/5</strong> &bull; +50 000 colis livrés avec succès à Dakar
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Colonne Visuelle : Carte Interactive de Suivi de Livraison -->
+          <div class="hero-visual reveal">
+            <!-- Badge flottant 1 -->
+            <div class="floating-badge badge-top-right">
+              <div class="floating-icon icon-blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="floating-text-main">Moyenne 38 min</div>
+                <div class="floating-text-sub">Temps record à Dakar</div>
+              </div>
+            </div>
+
+            <!-- Carte principale Suivi -->
+            <div class="hero-card-container">
+              <div class="delivery-status-header">
+                <div>
+                  <div class="delivery-id">Colis #DKR-8492</div>
+                  <strong style="font-size: 0.9375rem;">En cours d'acheminement</strong>
+                </div>
+                <span class="live-badge">
+                  <span class="badge badge-pulse"></span>
+                  GPS Actif
+                </span>
+              </div>
+
+              <!-- Trajet -->
+              <div class="delivery-route">
+                <div class="route-line"></div>
+                
+                <div class="route-point">
+                  <div class="point-dot"></div>
+                  <div class="point-label">Point de départ (Récupéré 14h15)</div>
+                  <div class="point-val">Dakar Plateau &bull; Rue Carnot</div>
+                </div>
+
+                <div class="route-point active">
+                  <div class="point-dot"></div>
+                  <div class="point-label">Destination finale (ETA 14h48)</div>
+                  <div class="point-val">Almadies &bull; Route des Almadies</div>
+                </div>
+              </div>
+
+              <!-- Fiche du Coursier -->
+              <div class="courier-card">
+                <div class="courier-avatar">MS</div>
+                <div class="courier-details">
+                  <div class="courier-name">
+                    <span>Moussa Sall</span>
+                    <!-- Verified Checkmark SVG -->
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="#0066FF"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                  </div>
+                  <div class="courier-moto">Yamaha Crypton &bull; DK-3921-AZ</div>
+                </div>
+                <div class="courier-eta">
+                  <div class="eta-time">18 min</div>
+                  <div class="eta-label">Arrivée estimée</div>
+                </div>
+              </div>
+
+              <!-- Bouton d'action rapide dans la carte -->
+              <button class="btn btn-whatsapp btn-block" onclick="openWhatsApp('Bonjour, je souhaite suivre une livraison LivrExpress.');">
+                Suivre ou contacter le coursier
+              </button>
+            </div>
+
+            <!-- Badge flottant 2 -->
+            <div class="floating-badge badge-bottom-left">
+              <div class="floating-icon icon-green">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="floating-text-main">Paiement Sécurisé</div>
+                <div class="floating-text-sub">Wave &bull; OM &bull; Cash</div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Bandeau Chiffres Clés / Réassurance
+         ========================================================================== -->
+    <div class="stats-banner">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <div class="stat-number">&lt; 45 Min</div>
+            <div class="stat-label">Délai moyen de livraison</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number">50 000+</div>
+            <div class="stat-label">Colis livrés sans incident</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number">99.4%</div>
+            <div class="stat-label">Taux de satisfaction client</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Couverture Dakar & Banlieue</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         3. Section « Comment ça marche » en 3 étapes
+         ========================================================================== -->
+    <section class="section section-alt" id="comment-ca-marche">
+      <div class="container">
+        
+        <div class="section-header reveal">
+          <div class="section-tag">Simplicité & Rapidité</div>
+          <h2 class="section-title">Comment ça marche en <span class="highlight">3 étapes simples</span></h2>
+          <p class="section-subtitle">
+            Une expérience de livraison pensée pour vous faire gagner un temps précieux, du départ jusqu'à l'arrivée de votre paquet.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          
+          <!-- Étape 1 -->
+          <div class="step-card reveal">
+            <div class="step-header">
+              <div class="step-icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                  <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                </svg>
+              </div>
+              <span class="step-number">01</span>
+            </div>
+            <h3 class="step-title">Commandez en 1 clic</h3>
+            <p class="step-description">
+              Indiquez l'adresse de collecte et de destination via notre formulaire web ou en envoyant directement un message sur WhatsApp.
+            </p>
+            <div class="step-highlight">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Réservation sans inscription obligatoire</span>
+            </div>
+          </div>
+
+          <!-- Étape 2 -->
+          <div class="step-card reveal">
+            <div class="step-header">
+              <div class="step-icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                  <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+              </div>
+              <span class="step-number">02</span>
+            </div>
+            <h3 class="step-title">Collecte sous 15 minutes</h3>
+            <p class="step-description">
+              Le coursier le plus proche de votre quartier est assigné automatiquement. Il récupère votre paquet et sécurise son transport.
+            </p>
+            <div class="step-highlight">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Coursiers professionnels géolocalisés</span>
+            </div>
+          </div>
+
+          <!-- Étape 3 -->
+          <div class="step-card reveal">
+            <div class="step-header">
+              <div class="step-icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <span class="step-number">03</span>
+            </div>
+            <h3 class="step-title">Livraison express & Paiement</h3>
+            <p class="step-description">
+              Le colis est remis en mains propres au destinataire sous 45 min. Paiement flexible à la livraison par Wave, Orange Money ou Espèces.
+            </p>
+            <div class="step-highlight">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Preuve de livraison par SMS & photo</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. Section Tarifs (3 offres transparentes)
+         ========================================================================== -->
+    <section class="section" id="tarifs">
+      <div class="container">
+        
+        <div class="section-header reveal">
+          <div class="section-tag">Tarifs clairs & sans surprise</div>
+          <h2 class="section-title">Des tarifs adaptés à <span class="highlight">tous vos besoins</span></h2>
+          <p class="section-subtitle">
+            Aucun frais caché. Choisissez la formule qui convient le mieux à l'urgence de vos envois à Dakar.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          
+          <!-- Offre 1 : Standard (Même Jour) -->
+          <div class="pricing-card reveal">
+            <div class="pricing-header">
+              <h3 class="pricing-plan-name">Standard Même Jour</h3>
+              <p class="pricing-plan-desc">Idéal pour les boutiques en ligne et les envois quotidiens programmés.</p>
+            </div>
+
+            <div class="pricing-price-wrap">
+              <span class="price-currency">Dès</span>
+              <span class="price-amount">1 500</span>
+              <span class="price-period">FCFA / course</span>
+            </div>
+
+            <ul class="pricing-features">
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Livraison garantie dans la journée (2h à 4h)</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Colis jusqu'à 5 kg</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Notification de livraison par SMS</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Paiement Wave / OM / Espèces</span>
+              </li>
+            </ul>
+
+            <button class="btn btn-secondary btn-block" data-open-modal="true" data-plan="standard">
+              Choisir Standard
+            </button>
+            <div class="pricing-guarantee">Annulation gratuite avant ramassage</div>
+          </div>
+
+          <!-- Offre 2 : Express Urgence 45 Min (Populaire) -->
+          <div class="pricing-card featured reveal">
+            <div class="pricing-badge-popular">Le Plus Populaire</div>
+            
+            <div class="pricing-header">
+              <h3 class="pricing-plan-name">Express 45 Min</h3>
+              <p class="pricing-plan-desc">Pour vos urgences absolues, plis administratifs, documents et repas chauds.</p>
+            </div>
+
+            <div class="pricing-price-wrap">
+              <span class="price-currency">Dès</span>
+              <span class="price-amount">2 500</span>
+              <span class="price-period">FCFA / course</span>
+            </div>
+
+            <ul class="pricing-features">
+              <li class="feature-item highlighted">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <strong>Livraison express sous 45 min chrono</strong>
+              </li>
+              <li class="feature-item highlighted">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <strong>Coursier dédié direct (sans arrêt intermédiaire)</strong>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Suivi GPS en temps réel par lien WhatsApp</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Colis & plis jusqu'à 10 kg</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Assurance colis incluse</span>
+              </li>
+            </ul>
+
+            <button class="btn btn-primary btn-block" data-open-modal="true" data-plan="express">
+              Commander en Express
+            </button>
+            <div class="pricing-guarantee">Prise en charge sous 15 min garantie</div>
+          </div>
+
+          <!-- Offre 3 : Pack Business / E-Commerce -->
+          <div class="pricing-card reveal">
+            <div class="pricing-header">
+              <h3 class="pricing-plan-name">Business & E-Commerce</h3>
+              <p class="pricing-plan-desc">Pour commerçants, restaurants, pharmacies et entreprises à fort volume.</p>
+            </div>
+
+            <div class="pricing-price-wrap">
+              <span class="price-currency">Dès</span>
+              <span class="price-amount">1 200</span>
+              <span class="price-period">FCFA / colis</span>
+            </div>
+
+            <ul class="pricing-features">
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Tarifs dégressifs au volume mensuel</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Collecte d'argent (Cash on Delivery & Wave)</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Reversals hebdomadaires garantis</span>
+              </li>
+              <li class="feature-item">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Gestion professionnelle des retours & SAV</span>
+              </li>
+            </ul>
+
+            <button class="btn btn-secondary btn-block" data-open-modal="true" data-plan="business">
+              Demander un devis pro
+            </button>
+            <div class="pricing-guarantee">Gestionnaire de compte dédié</div>
+          </div>
+
+        </div>
+
+        <!-- ==========================================================================
+             Simulateur de Tarif Interactif (Zones de Dakar)
+             ========================================================================== -->
+        <div class="simulator-section reveal" id="simulateur">
+          <div class="simulator-grid">
+            
+            <div class="simulator-info">
+              <span class="section-tag" style="background: rgba(255,255,255,0.15); color: #00D2FF;">Simulateur de course</span>
+              <h3>Estimez votre prix et votre délai en direct</h3>
+              <p>
+                Sélectionnez votre quartier de départ et d'arrivée. Notre algorithme calcule immédiatement le tarif exact et le temps de trajet estimé.
+              </p>
+
+              <div style="margin-bottom: 0.8rem; font-size: 0.8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #cbd5e1;">
+                Principales zones couvertes :
+              </div>
+              <div class="coverage-pills">
+                <span class="coverage-pill">Plateau</span>
+                <span class="coverage-pill">Almadies</span>
+                <span class="coverage-pill">Ngor</span>
+                <span class="coverage-pill">Yoff</span>
+                <span class="coverage-pill">Mermoz</span>
+                <span class="coverage-pill">Fann / Point E</span>
+                <span class="coverage-pill">Sacré-Cœur</span>
+                <span class="coverage-pill">Parcelles</span>
+                <span class="coverage-pill">Guédiawaye</span>
+                <span class="coverage-pill">Pikine</span>
+                <span class="coverage-pill">Rufisque</span>
+              </div>
+            </div>
+
+            <!-- Formulaire Simulateur -->
+            <div class="simulator-card">
+              <div class="form-group">
+                <label class="form-label" for="simPickup">Lieu de collecte (Départ)</label>
+                <select class="form-select" id="simPickup">
+                  <option value="zone1" selected>Dakar Plateau / Médina / Point E</option>
+                  <option value="zone2">Mermoz / Sacré-Cœur / Ouakam</option>
+                  <option value="zone3">Almadies / Ngor / Yoff</option>
+                  <option value="zone4">Grand Dakar / HLM / Liberté 6</option>
+                  <option value="zone5">Parcelles Assainies / Guédiawaye</option>
+                  <option value="zone6">Pikine / Thiaroye</option>
+                  <option value="zone7">Rufisque / Diamniadio / Keur Massar</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="simDropoff">Lieu de livraison (Destination)</label>
+                <select class="form-select" id="simDropoff">
+                  <option value="zone3" selected>Almadies / Ngor / Yoff</option>
+                  <option value="zone1">Dakar Plateau / Médina / Point E</option>
+                  <option value="zone2">Mermoz / Sacré-Cœur / Ouakam</option>
+                  <option value="zone4">Grand Dakar / HLM / Liberté 6</option>
+                  <option value="zone5">Parcelles Assainies / Guédiawaye</option>
+                  <option value="zone6">Pikine / Thiaroye</option>
+                  <option value="zone7">Rufisque / Diamniadio / Keur Massar</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="simType">Formule de livraison</label>
+                <select class="form-select" id="simType">
+                  <option value="express" selected>⚡ Express Urgent (moins de 45 min)</option>
+                  <option value="standard">📦 Standard (dans la journée 2h-4h)</option>
+                </select>
+              </div>
+
+              <!-- Résultat dynamique -->
+              <div class="sim-result-box">
+                <div>
+                  <div class="sim-result-label">Tarif estimé</div>
+                  <div class="sim-result-eta" id="simEtaDisplay">Délai estimé : 35 - 45 min</div>
+                </div>
+                <div class="sim-result-price" id="simPriceDisplay">2 500 FCFA</div>
+              </div>
+
+              <button class="btn btn-whatsapp btn-block" id="simOrderBtn">
+                <!-- Icône WhatsApp -->
+                <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+                <span>Commander ce trajet sur WhatsApp</span>
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. Section Témoignages (3 avis clients)
+         ========================================================================== -->
+    <section class="section section-alt" id="temoignages">
+      <div class="container">
+        
+        <div class="section-header reveal">
+          <div class="section-tag">Avis Clients</div>
+          <h2 class="section-title">Ce que disent nos <span class="highlight">clients à Dakar</span></h2>
+          <p class="section-subtitle">
+            Particuliers, commerçants et restaurateurs dakarois témoignent de la fiabilité de nos services.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          
+          <!-- Témoignage 1 -->
+          <article class="testimonial-card reveal">
+            <!-- Quote Icon SVG -->
+            <svg class="testimonial-quote-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+            </svg>
+
+            <div class="testimonial-rating">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+
+            <p class="testimonial-text">
+              « Grâce à LivrExpress, nos clientes reçoivent leurs robes le jour même, souvent en moins de 40 minutes. La collecte des paiements Wave à la livraison a permis d'augmenter nos ventes en ligne de 45% ! »
+            </p>
+
+            <div class="testimonial-author">
+              <div class="author-avatar">AD</div>
+              <div class="author-info">
+                <div class="author-name">Aïssatou Diop</div>
+                <div class="author-role">Fondatrice de Dakar Chic Boutique</div>
+                <div class="author-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 7.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>Dakar Plateau</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Témoignage 2 -->
+          <article class="testimonial-card reveal">
+            <svg class="testimonial-quote-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+            </svg>
+
+            <div class="testimonial-rating">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+
+            <p class="testimonial-text">
+              « J'avais oublié mon passeport et des contrats cruciaux chez moi avant un vol à AIBD. Le livreur est venu le chercher aux Almadies et l'a déposé en un temps record. Ponctuels et extrêmement polis ! »
+            </p>
+
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #10B981 0%, #059669 100%);">MN</div>
+              <div class="author-info">
+                <div class="author-name">Mamadou Ndiaye</div>
+                <div class="author-role">Consultant International & Particulier</div>
+                <div class="author-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 7.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>Almadies</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Témoignage 3 -->
+          <article class="testimonial-card reveal">
+            <svg class="testimonial-quote-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+            </svg>
+
+            <div class="testimonial-rating">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+
+            <p class="testimonial-text">
+              « En restauration, chaque minute compte pour préserver la saveur des plats. Avec leurs sacs isothermes et leur rapidité dans les embouteillages dakarois, nos commandes arrivent chaudes et intactes. »
+            </p>
+
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #FF6B35 0%, #EA580C 100%);">CF</div>
+              <div class="author-info">
+                <div class="author-name">Chef Cheikh Fall</div>
+                <div class="author-role">Gérant du restaurant Le Teranga Grill</div>
+                <div class="author-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 7.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>Mermoz</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         FAQ Accordion (Questions Fréquentes)
+         ========================================================================== -->
+    <section class="section">
+      <div class="container">
+        
+        <div class="section-header reveal">
+          <div class="section-tag">FAQ</div>
+          <h2 class="section-title">Questions fréquemment <span class="highlight">posées</span></h2>
+          <p class="section-subtitle">
+            Tout ce que vous devez savoir pour expédier et recevoir vos colis en toute sérénité.
+          </p>
+        </div>
+
+        <div class="faq-container reveal">
+          
+          <div class="faq-item active">
+            <button class="faq-question">
+              <span>Quels sont les moyens de paiement acceptés ?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              Nous acceptons les paiements via <strong>Wave</strong>, <strong>Orange Money</strong>, <strong>Free Money</strong> ainsi que le règlement en <strong>Espèces (Cash)</strong> à la remise du colis par l'expéditeur ou le destinataire.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Livrez-vous également dans la banlieue dakaroise ?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              Oui, absolument ! Nous couvrons tout le département de Dakar ainsi que Guédiawaye, Pikine, Thiaroye, Keur Massar, Rufisque et Diamniadio.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Quel est le poids et la taille maximum d'un colis ?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              Nos coursiers à moto transportent des colis et plis jusqu'à <strong>15 kg</strong> et d'un volume adapté au caisson sécurisé (45x45x45 cm). Pour les marchandises plus volumineuses, nous disposons également de triporteurs et camionnettes dédiées.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Comment suivre mon coursier en temps réel ?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              Dès la confirmation de votre commande, vous recevez un lien de suivi GPS sécurisé par WhatsApp / SMS. Vous pouvez visualiser la position exacte du coursier et son heure d'arrivée estimée.
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Bannière d'Appel à l'Action (CTA Intermédiaire)
+         ========================================================================== -->
+    <div class="container" style="margin-bottom: 5.5rem;">
+      <div class="cta-banner reveal">
+        <div class="cta-banner-content">
+          <h2 class="cta-banner-title">Un colis urgent à livrer dès maintenant ?</h2>
+          <p class="cta-banner-subtitle">
+            Nos coursiers sont prêts à intervenir dans votre quartier en moins de 15 minutes.
+          </p>
+          <div class="cta-banner-actions">
+            <button class="btn btn-primary" data-open-modal="true" data-plan="express">
+              Commander un coursier
+            </button>
+            <a href="#" class="btn btn-outline-white" onclick="openWhatsApp('Bonjour LivrExpress ! Je souhaite une assistance pour une livraison rapide.'); return false;">
+              Discuter sur WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ==========================================================================
+       6. Footer avec contacts & Réseaux Sociaux
+       ========================================================================== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Marque & Description -->
+        <div class="footer-brand">
+          <a href="#hero" class="logo" style="color: #ffffff;">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.4-1.7-1.1-2.2l-3.4-2.6A2 2 0 0 0 16.3 8H14V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v11c0 .6.4 1 1 1h2"></path>
+                <circle cx="7" cy="17" r="3"></circle>
+                <circle cx="17" cy="17" r="3"></circle>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <div class="logo-brand">Livr<span class="accent">Express</span></div>
+              <span class="logo-tagline" style="color: #94a3b8;">Dakar &bull; Sénégal</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            LivrExpress est l'entreprise leader de la livraison rapide urbaine à Dakar. Nous connectons entreprises, e-commerçants et particuliers avec le réseau de coursiers le plus réactif du Sénégal.
+          </p>
+          <div class="footer-payment-badges">
+            <span class="payment-badge">Wave</span>
+            <span class="payment-badge">Orange Money</span>
+            <span class="payment-badge">Cash à la livraison</span>
+          </div>
+        </div>
+
+        <!-- Navigation Rapide -->
+        <div>
+          <h4 class="footer-heading">Services</h4>
+          <div class="footer-links">
+            <a href="#tarifs" class="footer-link">&bull; Course Express 45 Min</a>
+            <a href="#tarifs" class="footer-link">&bull; Livraison Même Jour</a>
+            <a href="#tarifs" class="footer-link">&bull; Solution E-Commerce Pro</a>
+            <a href="#simulateur" class="footer-link">&bull; Simulateur de Tarifs</a>
+            <a href="#comment-ca-marche" class="footer-link">&bull; Suivi de Colis GPS</a>
+          </div>
+        </div>
+
+        <!-- Quartiers de Dakar -->
+        <div>
+          <h4 class="footer-heading">Zones Desservies</h4>
+          <div class="footer-links">
+            <span class="footer-link">&bull; Dakar Plateau & Médina</span>
+            <span class="footer-link">&bull; Almadies, Ngor & Yoff</span>
+            <span class="footer-link">&bull; Mermoz & Sacré-Cœur</span>
+            <span class="footer-link">&bull; Parcelles & Guédiawaye</span>
+            <span class="footer-link">&bull; Pikine & Rufisque</span>
+          </div>
+        </div>
+
+        <!-- Coordonnées & Réseaux Sociaux -->
+        <div>
+          <h4 class="footer-heading">Contactez-nous</h4>
+          <div class="footer-contact-list">
+            
+            <div class="contact-item">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <div>
+                <strong>+221 33 800 00 00</strong><br>
+                <span style="font-size: 0.8125rem; color: #94a3b8;">+221 77 123 45 67 (WhatsApp)</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div>contact@livrexpress.sn</div>
+            </div>
+
+            <div class="contact-item">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div>14 Rue Carnot x Félix Faure, Dakar Plateau, Sénégal</div>
+            </div>
+
+            <div class="contact-item">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <div>Lun &ndash; Dim : 07h00 &ndash; 23h00 (Service continu)</div>
+            </div>
+
+          </div>
+
+          <!-- Réseaux Sociaux -->
+          <div class="social-links">
+            <!-- WhatsApp -->
+            <a href="#" class="social-btn social-wa" onclick="openWhatsApp(); return false;" aria-label="WhatsApp LivrExpress">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            </a>
+            <!-- Instagram -->
+            <a href="#" class="social-btn" aria-label="Instagram LivrExpress">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <!-- Facebook -->
+            <a href="#" class="social-btn" aria-label="Facebook LivrExpress">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="#" class="social-btn" aria-label="LinkedIn LivrExpress">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <!-- TikTok -->
+            <a href="#" class="social-btn" aria-label="TikTok LivrExpress">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.24 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.86 1.48-.04 2.8-1.16 3.04-2.61.16-.76.15-1.55.15-2.33V.02h.02z"/></svg>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Copyright & Mentions -->
+      <div class="footer-bottom">
+        <div>
+          &copy; <span id="currentYear">2026</span> LivrExpress Sénégal. Tous droits réservés.
+        </div>
+        <div class="footer-legal-links">
+          <a href="#">Mentions Légales</a>
+          <a href="#">Politique de Confidentialité</a>
+          <a href="#">CGV</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Bouton Flottant WhatsApp (Accès Permanent)
+       ========================================================================== -->
+  <a href="#" class="floating-whatsapp" onclick="openWhatsApp('Bonjour LivrExpress ! Je souhaite réserver une livraison rapide.'); return false;" aria-label="Commander sur WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+    <span>Commander sur WhatsApp</span>
+  </a>
+
+  <!-- ==========================================================================
+       Modal de Commande Express
+       ========================================================================== -->
+  <div class="modal-overlay" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Fermer la fenêtre">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalTitle">Commander un coursier</h3>
+        <p class="modal-subtitle">Remplissez les détails ci-dessous pour une prise en charge immédiate.</p>
+      </div>
+
+      <form id="orderForm">
+        <div class="form-group">
+          <label class="form-label" for="modalServiceType">Formule choisie</label>
+          <select class="form-select" id="modalServiceType">
+            <option value="Express 45 Min (2 500 FCFA)">⚡ Express 45 Min (2 500 FCFA)</option>
+            <option value="Standard Même Jour (1 500 FCFA)">📦 Standard Même Jour (1 500 FCFA)</option>
+            <option value="Offre Business / E-Commerce">🏢 Offre Business / E-Commerce</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="orderName">Votre Nom ou Entreprise</label>
+          <input type="text" class="form-input" id="orderName" placeholder="Ex: Fatou Sall" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="orderPhone">Numéro de téléphone / WhatsApp</label>
+          <input type="tel" class="form-input" id="orderPhone" placeholder="Ex: 77 123 45 67" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="orderPickup">Adresse de ramassage (Départ)</label>
+          <input type="text" class="form-input" id="orderPickup" placeholder="Ex: Dakar Plateau, Rue Carnot..." required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="orderDropoff">Adresse de livraison (Destination)</label>
+          <input type="text" class="form-input" id="orderDropoff" placeholder="Ex: Almadies, près de la Brioche Dorée..." required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="orderDetails">Description du colis (Optionnel)</label>
+          <input type="text" class="form-input" id="orderDetails" placeholder="Ex: Pli de documents, Vêtement, etc.">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1.5rem;">
+          <!-- WhatsApp Icon -->
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width: 18px; height: 18px;">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+          </svg>
+          <span>Confirmer et envoyer sur WhatsApp</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
